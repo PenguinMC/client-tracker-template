@@ -1,47 +1,61 @@
-# 📊 Client Tracker Spreadsheet Template
+# 📊 All-in-One Service Business Manager
 
-A clean, aesthetic client management spreadsheet with a rainbow pastel design. Built for small businesses, freelancers, and agencies to organize clients, tasks, and communications in one place.
+A comprehensive service business spreadsheet template with 16 tabs, designed with a pastel rainbow aesthetic inspired by [SerenatasJourney](https://www.etsy.com/shop/SerenatasJourney).
 
-**Design inspired by [SerenatasJourney](https://www.etsy.com/shop/SerenatasJourney)** — thoughtful aesthetics, functional layouts, beginner-friendly.
+Streamline your service business with essential tools for client management, task tracking, invoicing, bookkeeping, and budgeting — all in one place.
 
 ## 🎨 Design Style
 
-- **Rainbow pastel color palette** — coral, sky blue, mint, lavender, peach, soft yellow
-- **Dark header rows** with white text for contrast
-- **Alternating row colors** for readability
-- **Emoji-enhanced tabs** for quick navigation
-- **Conditional formatting** on priority and status fields
+- **Pastel rainbow column headers** — each column gets a different soft pastel (pink, peach, yellow, mint, sky blue, lavender)
+- **Clean white backgrounds** with light gray borders
+- **No gridlines** — modern, minimal aesthetic
+- **Color-coded status cells** — green for done, blue for in progress, yellow for waiting, red for overdue
+- **Emoji tab labels** for quick visual navigation
+- **Colored tab strips** matching their section theme
+- **KPI dashboard cards** with pastel accent backgrounds
 - **Data validation dropdowns** for consistent data entry
+- **Frozen header rows** on data-heavy tabs
 
-## 📑 Tabs Included
+## 📑 16 Tabs Included
 
-| Tab | Purpose |
-|-----|---------|
-| ⚙️ Setup | Customize categories, priorities, communication methods, and task statuses |
-| 👥 Client Database | Centralized client contact info, categories, and notes |
-| ✅ Task Tracker | Manage deadlines, priorities, and assignments per client |
-| 💬 Communication Log | Record every interaction with follow-up tracking |
-| 📊 Dashboard | KPI cards, pie chart, bar chart, and recent activity summary |
-| 📖 Instructions | Step-by-step guide to get started |
+| # | Tab | Purpose |
+|---|-----|---------|
+| 1 | 📋 Instructions | Getting started guide and tab overview |
+| 2 | ⚙️ Setup | Business info, categories, statuses, priorities, payment methods |
+| 3 | 📊 Dashboard | KPI cards, today/tomorrow summaries, client overview, pending payments, charts |
+| 4 | 📅 Calendar | Monthly calendar with events, appointments, and task entries |
+| 5 | 👥 Clients | Full client database with 14 columns — contacts, categories, contract values |
+| 6 | 💬 Communication Log | Every client interaction logged with follow-up tracking |
+| 7 | ☑️ Task-Project Tracker | Tasks with priorities, status, delegation, % complete, checkboxes |
+| 8 | 🧾 Invoices | Invoice management with line items, tax, totals, payment status |
+| 9 | 🖨️ Print-Invoice | Clean printable invoice template |
+| 10 | 🟢 Income Entry | Income transactions with tax, reconciliation status |
+| 11 | 🔴 Expense Entry | Expense tracking with categories, cost types, reconciliation |
+| 12 | 📆 Monthly View | Monthly financial summary with category breakdowns and cashflow |
+| 13 | 📊 12-Month View | Annual overview with revenue/expense line chart |
+| 14 | 🔄 Reconciliation | Transaction reconciliation with filters and period selection |
+| 15 | ⚖️ Balance | Account balances by payment method with pie chart |
+| 16 | 💰 Budget | Income and expense budgets with actual vs. budget tracking |
 
 ## 🚀 Getting Started
 
 1. Download `Client_Tracker_Template.xlsx`
 2. Open in **Google Sheets** (File > Import) or **Microsoft Excel**
-3. Start with the **⚙️ Setup** tab to customize your categories
-4. Add clients, create tasks, and log communications
-5. Check the **📊 Dashboard** for your overview
+3. Start with **⚙️ Setup** to configure your business details
+4. Add clients, log communications, create tasks
+5. Manage invoices and track income/expenses
+6. Review the **📊 Dashboard** for your complete business overview
 
-## 📋 Features
+## 📋 Demo Data Included
 
-- **8 sample clients** with realistic data to explore
-- **10 sample tasks** with priority levels and status tracking
-- **8 communication log entries** with follow-up dates
-- **Pie chart** — Clients by Category
-- **Bar chart** — Tasks by Status
-- **KPI summary cards** — Total clients, active clients, open tasks, overdue tasks, comms this week, follow-ups due
-- **Frozen header rows** on data tabs for easy scrolling
-- **Dropdown validation** on Category, Status, Priority, and Direction fields
+- 8 sample clients with full contact details
+- 12 tasks with priorities and completion percentages
+- 10 communication log entries with follow-up dates
+- 8 invoices across paid, pending, and draft statuses
+- 5 income entries and 8 expense entries
+- Monthly and annual financial summaries
+- Budget vs. actual comparisons
+- Reconciliation records
 
 ## 🛠 Compatibility
 
@@ -51,9 +65,9 @@ A clean, aesthetic client management spreadsheet with a rainbow pastel design. B
 
 ## 📁 Files
 
-- `Client_Tracker_Template.xlsx` — The spreadsheet template
-- `generate_spreadsheet.py` — Python script to regenerate/customize the template
+- `Client_Tracker_Template.xlsx` — The complete 16-tab spreadsheet
+- `generate_spreadsheet.py` — Python script to regenerate or customize
 
 ## License
 
-MIT — use it however you want.
+MIT
